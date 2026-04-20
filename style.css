@@ -1,0 +1,31 @@
+body {
+  background: #0a0a0a;
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 50px;
+}
+
+.card {
+  width: 300px;
+  margin: 20px auto;
+  padding: 10px;
+  background: #111;
+  border: 1px solid gold;
+  border-radius: 10px;
+}
+
+img, video {
+  width: 100%;
+  border-radius: 8px;
+}
